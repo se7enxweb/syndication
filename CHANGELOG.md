@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.20 (2026-12-02)
+
+- Updated: The stylesheet's colour fallbacks are the Tailwind CSS 3.4 palette that the admin4 tokens use (pull request
+  #2 by ekke).
+- Updated: The feed form and the start page carry no `style` attribute: the hidden default button and the New forms
+  take classes of `syndication.css`.
+
 ## 1.3.18 (2026-10-30)
 
 - Updated: The import wizard falls back to `soap.php`. When the server address names `index_soap.php` and no feed list comes back, step 1 tries the same address with `soap.php` once (the SOAP server of an exporting site on Exponential 6.0.14 or older) and keeps that address when it answers; otherwise the address entered stays and the usual warning is shown (`eZSyndicationUI::soapFallbackServer()`).
