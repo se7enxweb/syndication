@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/syndication",
     "description": "Content syndication between Exponential installations over SOAP: export parts of the content tree as feeds on one site and import them into another, with filters, approval, a dashboard, console commands and cronjob parts.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "exponential",
         "exponential legacy",
@@ -44,12 +44,13 @@
     "require": {
         "php": ">=8.0",
         "ext-dom": "*",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "suggest": {
         "ext-curl": "Needed to fetch feeds from a SOAP server addressed over https"
     },
     "extra": {
+        "exponential-extension-name": "syndication",
         "ezpublish-legacy-extension-name": "syndication",
         "installer-name": "syndication"
     }
