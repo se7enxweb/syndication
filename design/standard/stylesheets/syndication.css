@@ -75,3 +75,8 @@
 /* Background run */
 .syn-log { margin: 0; padding: 0.6em 0.8em; max-height: 14em; overflow: auto; border-radius: var(--a4-radius-s, 6px); background: var(--a4-code-bg, #1e293b); color: var(--a4-code-ink, #e2e8f0); font-size: 0.85em; line-height: 1.45; white-space: pre-wrap; word-break: break-word; }
 .syn-log:empty { display: none; }
+
+/* The hidden default button of the feed form (edit.tpl): Enter in a field saves, the button itself is off screen */
+.syn-default-submit { position: absolute; left: -9999px; }
+/* The "New" forms beside a heading of the start page (menu.tpl) stay on the heading's line */
+.syn-inline-form { display: inline; }

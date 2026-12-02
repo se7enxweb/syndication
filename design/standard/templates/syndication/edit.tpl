@@ -1,6 +1,6 @@
 {ezcss_require( 'syndication.css' )}
 <form action={concat( 'syndication/edit/', $syndication_feed.id )|ezurl} method="post" name="Syndication">
-<input type="submit" name="Store" value="{'Save'|i18n( 'extension/syndication' )|wash}" style="position:absolute;left:-9999px" tabindex="-1" aria-hidden="true" />
+<input type="submit" name="Store" value="{'Save'|i18n( 'extension/syndication' )|wash}" class="syn-default-submit" tabindex="-1" aria-hidden="true" />
 
 <div class="context-block syn">
     <div class="box-header">

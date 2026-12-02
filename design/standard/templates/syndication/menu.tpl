@@ -59,7 +59,7 @@
                 </p>
                 <div class="syn-links">
                     <a class="button" href={'syndication/list'|ezurl}>{'Feeds'|i18n( 'extension/syndication' )}</a>
-                    {if $can_create_feed}<form action={'syndication/list'|ezurl} method="post" style="display:inline"><input class="defaultbutton" type="submit" name="CreateButton" value="{'New feed'|i18n( 'extension/syndication' )|wash}" /></form>{/if}
+                    {if $can_create_feed}<form action={'syndication/list'|ezurl} method="post" class="syn-inline-form"><input class="defaultbutton" type="submit" name="CreateButton" value="{'New feed'|i18n( 'extension/syndication' )|wash}" /></form>{/if}
                 </div>
             </section>
 
@@ -78,7 +78,7 @@
                 </p>
                 <div class="syn-links">
                     <a class="button" href={'syndication/import_list'|ezurl}>{'Imports'|i18n( 'extension/syndication' )}</a>
-                    {if $can_create_import}<form action={'syndication/import_list'|ezurl} method="post" style="display:inline"><input class="defaultbutton" type="submit" name="Create" value="{'New import'|i18n( 'extension/syndication' )|wash}" /></form>{/if}
+                    {if $can_create_import}<form action={'syndication/import_list'|ezurl} method="post" class="syn-inline-form"><input class="defaultbutton" type="submit" name="Create" value="{'New import'|i18n( 'extension/syndication' )|wash}" /></form>{/if}
                 </div>
             </section>
 
