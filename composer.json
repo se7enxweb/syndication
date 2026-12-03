@@ -50,6 +50,7 @@
         "ext-curl": "Needed to fetch feeds from a SOAP server addressed over https"
     },
     "extra": {
+        "exponential": { "status": "supported" },
         "exponential-extension-name": "syndication",
         "ezpublish-legacy-extension-name": "syndication",
         "installer-name": "syndication"

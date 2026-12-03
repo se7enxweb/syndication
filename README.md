@@ -375,3 +375,5 @@ discontinued by its creator after about eighteen years. 7x published the extensi
 Exponential since: PHP 8 support, a dashboard, console commands, background runs, translations in twelve languages
 and a modern administration. 7x (<https://se7enx.com>) is a web design, development, support and hosting company,
 formerly known as Brookins Consulting.
+
+**Official status:** Officially Supported for Exponential 6.
